@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shifat Hossain 👋
 
-<!--
-**Shifourt/Shifourt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer from Bangladesh building fast, responsive web apps with **React, Next.js and TypeScript**. I built a full learning management system end to end at GradLeap, and I'm currently contributing to open source through NSoC '26.
 
-Here are some ideas to get you started:
+🌐 [Portfolio](https://shifathossain.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/shif4t/) · ✉️ shifatwhere@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack
+React · Next.js · TypeScript · Tailwind CSS · Vite · Framer Motion · TanStack Query · Zustand
+Also: Django · PostgreSQL · Redis
+
+### 🚀 Featured projects
+- **[Portfolio](https://shifathossain.vercel.app)** — my personal site (Next.js, Tailwind, Framer Motion)
+- **[Task Board](https://task-board-one-mauve.vercel.app/)** — kanban board web app
+- **[Weather Dashboard](https://weather-dashboard-pi-lac.vercel.app/)** — live weather dashboard
+- **[Mini Shop](https://mini-shop-amber.vercel.app/)** — e-commerce front end with cart
+
+### 🌱 Currently
+- Contributing to open source (NSoC '26) — 8 pull requests so far
+- Open to remote Frontend Developer roles
