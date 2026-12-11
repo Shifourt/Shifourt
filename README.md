@@ -2,7 +2,7 @@
 
 Frontend Developer from Bangladesh building fast, responsive web apps with **React, Next.js and TypeScript**. I built a full learning management system end to end at GradLeap, and I'm currently contributing to open source through NSoC '26.
 
-🌐 [Portfolio](https://shifathossain.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/shif4t/) · ✉️ shifatwhere@gmail.com
+🌐 [Portfolio](https://shifathossain.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/shifathere/) · ✉️ shifatwhere@gmail.com
 
 ### 🛠️ Stack
 React · Next.js · TypeScript · Tailwind CSS · Vite · Framer Motion · TanStack Query · Zustand
