@@ -9,6 +9,7 @@ React · Next.js · TypeScript · Tailwind CSS · Vite · Framer Motion · TanSt
 Also: Django · PostgreSQL · Redis
 
 ### 🚀 Featured projects
+- **[GradLeap LMS](https://github.com/Shifourt/Gradleap-Website)** — full-stack learning platform I built end to end (React 19, TypeScript, Django REST, PostgreSQL)
 - **[Portfolio](https://shifathossain.vercel.app)** — my personal site (Next.js, Tailwind, Framer Motion)
 - **[Task Board](https://task-board-one-mauve.vercel.app/)** — kanban board web app
 - **[Weather Dashboard](https://weather-dashboard-pi-lac.vercel.app/)** — live weather dashboard
