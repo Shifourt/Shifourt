@@ -1,6 +1,6 @@
 # Hi, I'm Shifat Hossain 👋
 
-Frontend Developer from Bangladesh building fast, responsive web apps with **React, Next.js and TypeScript**. I built a full learning management system end to end at GradLeap, and I'm currently contributing to open source through NSoC '26.
+Full Stack Developer from Bangladesh building fast, responsive web apps with **React, Next.js, TypeScript and Django**. I built a full learning management system end to end at GradLeap, and I'm currently contributing to open source through NSoC '26.
 
 🌐 [Portfolio](https://shifathossain.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/shifathere/) · ✉️ shifatwhere@gmail.com
 
@@ -17,4 +17,4 @@ Also: Django · PostgreSQL · Redis
 
 ### 🌱 Currently
 - Contributing to open source (NSoC '26) — 8 pull requests so far
-- Open to remote Frontend Developer roles
+- Open to remote Full Stack Developer roles
