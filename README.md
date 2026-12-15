@@ -16,5 +16,5 @@ Also: Django · PostgreSQL · Redis
 - **[Mini Shop](https://mini-shop-amber.vercel.app/)** — e-commerce front end with cart
 
 ### 🌱 Currently
-- Contributing to open source (NSoC '26) — 8 pull requests so far
+- Contributing to open source (NSoC '26) — [7 merged pull requests](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pulls?q=is%3Apr+author%3AShifourt+is%3Amerged) in Open-Source-Contribution-Atelier
 - Open to remote Full Stack Developer roles
