@@ -17,4 +17,5 @@ Also: Django · PostgreSQL · Redis
 
 ### 🌱 Currently
 - Contributing to open source (NSoC '26) — [7 merged pull requests](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pulls?q=is%3Apr+author%3AShifourt+is%3Amerged) in Open-Source-Contribution-Atelier
+- Merged in [contributor-magnet](https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/11) — light theme shipped in release 1.2.0
 - Open to remote Full Stack Developer roles
